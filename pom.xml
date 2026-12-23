@@ -93,7 +93,7 @@
 					<dependency>
 						<groupId>org.codehaus.mojo</groupId>
 						<artifactId>extra-enforcer-rules</artifactId>
-						<version>1.13.0</version>
+						<version>1.14.0</version>
 					</dependency>
 				</dependencies>
 			</plugin>
@@ -229,7 +229,7 @@
 					<plugin>
 						<groupId>org.apache.maven.plugins</groupId>
 						<artifactId>maven-source-plugin</artifactId>
-						<version>3.4.0</version>
+						<version>3.5.0</version>
 						<executions>
 							<execution>
 								<id>attach-sources</id>
